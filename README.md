@@ -20,15 +20,17 @@ This repository holds the releases of the Samsung app, ready to install with [Ap
 - Groups, favourites, recently watched and a catch-up group; pin, hide, lock and sort groups, and make your own (hold OK)
 - Two layouts: the schedule beside the channel list, or a guide grid
 - A full programme guide: now and next on every channel, and a TV Catalogue over several days
+- A programme's episode number and title next to its title, where your provider's guide gives them
 - Programme reminders, and search across channels and programmes
 - Catch-up where your provider has it: replay programmes, start one over, and rewind live TV
 - CH+ and CH- can page the channel list a page at a time, either way round
 - Stream quality for each channel, and a channel's guide chosen by hand
-- Your own channel numbers and remote buttons
+- Your own channel numbers and remote buttons, and a number pad on the screen for remotes without digit keys
 
 **Movies and series**
 - Movies & Series on a screen of their own: sort, hide what you have watched, and jump by letter
 - Continue watching and Recently added, episodes marked as watched, and Skip intro and Up next
+- Sorted as your provider sends it, newest added, A to Z, year or rating, with a Default sort of your own, and quick even in a huge library
 - A page for each film, with its story, cast and director, and series in the same look with a row of episodes
 - Mark what you watch on your Simkl account
 
@@ -43,7 +45,7 @@ This repository holds the releases of the Samsung app, ready to install with [Ap
 **Yours**
 - Profiles, each with their own favourites and history
 - Aqua, OLED and Custom themes with 24 accent colours, three text sizes
-- 17 languages: English, Spanish, French, German, Portuguese, Italian, Polish, Russian, Hindi, Japanese, Korean, Hebrew, Arabic, Chinese, Turkish, Finnish and Vietnamese
+- 25 languages: English, Spanish, French, German, Portuguese, Italian, Polish, Russian, Hindi, Japanese, Korean, Hebrew, Arabic, Chinese, Turkish, Finnish, Vietnamese, Dutch, Romanian, Greek, Ukrainian, Swedish, Czech, Persian and Indonesian
 - Settings with a search, a parental PIN and channel locks
 - No advertisements, no tracking, no account
 
