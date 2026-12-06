@@ -14,7 +14,7 @@ This repository holds the releases of the Samsung app, ready to install with [Ap
 - M3U playlists, Xtream Codes accounts and MAG (Stalker) portals, several at once
 - Setup from your phone: scan a code on the TV and type the details on your phone. The playlist is encrypted on the phone and only your TV can read it.
 - An Xtream account can have a guide (EPG) address of its own, from the TV or from the phone
-- Send playlists and settings to another TV, and back up to your phone or a file
+- Send playlists and settings to another TV, and back up to your phone or a file, or send a backup from your phone to the TV
 
 **Live TV and the guide**
 - Groups, favourites, recently watched and a catch-up group; pin, hide, lock and sort groups, and make your own (hold OK)
@@ -22,7 +22,8 @@ This repository holds the releases of the Samsung app, ready to install with [Ap
 - A full programme guide: now and next on every channel, and a TV Catalogue over several days
 - A programme's episode number and title next to its title, where your provider's guide gives them
 - Programme reminders, and search across channels and programmes
-- Catch-up where your provider has it: replay programmes, start one over, and rewind live TV
+- Catch-up where your provider has it: replay programmes, start one over, and rewind live TV; the past days earlier guide reads brought are kept
+- Record to a USB stick in the TV (2019 sets and later), while AquaPlay is open
 - CH+ and CH- can page the channel list a page at a time, either way round
 - Stream quality for each channel, and a channel's guide chosen by hand
 - Your own channel numbers and remote buttons, and a number pad on the screen for remotes without digit keys
@@ -31,20 +32,22 @@ This repository holds the releases of the Samsung app, ready to install with [Ap
 - Movies & Series on a screen of their own: sort, hide what you have watched, and jump by letter
 - Continue watching and Recently added, episodes marked as watched, and Skip intro and Up next
 - Sorted as your provider sends it, newest added, A to Z, year or rating, with a Default sort of your own, and quick even in a huge library
-- A page for each film, with its story, cast and director, and series in the same look with a row of episodes
+- A page for each film, with its story, cast and director, and series in the same look with their cast and director and a row of episodes
+- OK over a film or an episode shows the info bar first, with Pause ready; OK again pauses
 - Mark what you watch on your Simkl account
 
 **Playback**
 - Hold OK while watching for a menu with everything
 - Subtitles in a panel beside the picture: found online (OpenSubtitles), in your language, with sync, size and colour
-- Audio and subtitle tracks remembered for each channel, film or series, picture size
+- Audio and subtitle tracks remembered for each channel, film or series, picture size; the remote's Subtitle and Audio buttons step through them
+- DVB subtitles on TVHeadend channels
 - A channel, film or episode that drops reconnects by itself, films and episodes from where they stopped
 - A choice of HLS player for live channels that keep stopping
 - A delay warning, a sleep timer and a clock in the corner
 
 **Yours**
 - Profiles, each with their own favourites and history
-- Aqua, OLED and Custom themes with 24 accent colours, three text sizes
+- Aqua, OLED and Custom themes with 24 accent colours, four text sizes up to Extra large
 - 25 languages: English, Spanish, French, German, Portuguese, Italian, Polish, Russian, Hindi, Japanese, Korean, Hebrew, Arabic, Chinese, Turkish, Finnish, Vietnamese, Dutch, Romanian, Greek, Ukrainian, Swedish, Czech, Persian and Indonesian
 - Settings with a search, a parental PIN and channel locks
 - No advertisements, no tracking, no account
@@ -74,7 +77,7 @@ The `.wgt` is unsigned on purpose: Apps2Samsung signs it for your TV as it insta
 
 ## Updating
 
-Download the new `.wgt` and install it the same way, from the same computer. It replaces the old one and keeps your playlists and settings. From version 1.0.54, AquaPlay updates itself: once a day it asks GitHub for this repository's latest release, downloads it, checks it and asks you to restart into it (Settings → Advanced → New versions: update automatically, only say so, or off). Versions 1.0.40 to 1.0.53 only tell you when a new version is out.
+Download the new `.wgt` and install it the same way, from the same computer. It replaces the old one and keeps your playlists and settings. From version 1.0.54, AquaPlay updates itself. From 1.0.56 it asks GitHub for this repository's latest release each time it opens, downloads a newer one by itself, checks it, and opens in it the next time you start AquaPlay (Settings → Advanced → New versions: update automatically, only say so, or off). Versions 1.0.40 to 1.0.53 only tell you when a new version is out.
 
 A copy installed from a different computer was signed with a different certificate, and the TV will not install over it. Back up to your phone first (AquaPlay's Settings), then delete AquaPlay on the TV (Apps, then the settings gear) and install again.
 
