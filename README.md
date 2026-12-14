@@ -18,11 +18,13 @@ This repository holds the releases of the Samsung app, ready to install with [Ap
 
 **Live TV and the guide**
 - Groups, favourites, recently watched and a catch-up group; pin, hide, lock and sort groups, and make your own (hold OK)
+- All favourites: one list with the favourites of every playlist
+- Hide channels with no guide, and press Left or Right on the list to change group (settings)
 - Two layouts: the schedule beside the channel list, or a guide grid
 - A full programme guide: now and next on every channel, and a TV Catalogue over several days
 - A programme's episode number and title next to its title, where your provider's guide gives them
 - Programme reminders, and search across channels and programmes
-- Catch-up where your provider has it: replay programmes, start one over, and rewind live TV; the past days earlier guide reads brought are kept
+- Catch-up where your provider has it: replay programmes, start one over, and rewind live TV; the past days earlier guide reads brought are kept; when a programme ends, keep watching or go back
 - Record to a USB stick in the TV (2019 sets and later), while AquaPlay is open
 - CH+ and CH- can page the channel list a page at a time, either way round
 - Stream quality for each channel, and a channel's guide chosen by hand
@@ -33,6 +35,8 @@ This repository holds the releases of the Samsung app, ready to install with [Ap
 - Continue watching and Recently added, episodes marked as watched, and Skip intro and Up next
 - Sorted as your provider sends it, newest added, A to Z, year or rating, with a Default sort of your own, and quick even in a huge library
 - A page for each film, with its story, cast and director, and series in the same look with their cast and director and a row of episodes
+- Films and series from addons you add, with the address sent from your phone
+- Trailers play inside AquaPlay
 - OK over a film or an episode shows the info bar first, with Pause ready; OK again pauses
 - Mark what you watch on your Simkl account
 
@@ -89,7 +93,7 @@ Join the **[Discord](https://discord.gg/5A5mDrwK8w)** · Follow **[@AquaPlayIPTV
 
 ## Also on Android TV
 
-AquaPlay is on [Google Play](https://play.google.com/store/apps/details?id=com.aquaplay.tv) for Android TV and Google TV, with multi-view and recording as well (some features are Premium there).
+AquaPlay is on [Google Play](https://play.google.com/store/apps/details?id=com.aquaplay.tv) for Android TV and Google TV, with multi-view as well (some features are Premium there).
 
 ## Questions, problems and ideas
 
