@@ -15,11 +15,15 @@ This repository holds the releases of the Samsung app, ready to install with [Ap
 - Setup from your phone: scan a code on the TV and type the details on your phone. The playlist is encrypted on the phone and only your TV can read it.
 - An Xtream account can have a guide (EPG) address of its own, from the TV or from the phone
 - Reload a playlist on its own, or together with its guide; a catch-up type for each playlist
+- Linked devices: link your TVs and boxes with a code, and they share playlists, favourites and Continue watching; a new TV can be set up like another one
+- The date your playlist expires, with reminders, and a User-Agent for each playlist
 - Send playlists and settings to another TV, and back up to your phone or a file, or send a backup from your phone to the TV
 
 **Live TV and the guide**
 - Groups, favourites, recently watched and a catch-up group; pin, hide, lock and sort groups, and make your own (hold OK)
 - All favourites: one list with the favourites of every playlist
+- Backup channels for one that fails, or on to the next channel by itself
+- Sort favourites and give them their own numbers, number each group from 1, put a group in the main menu, and hide country codes in names
 - Categories in the TV Catalogue (films, sport, news and more) and programme pictures, where your guide has them
 - Hide channels with no guide, and press Left or Right on the list to change group (settings)
 - Two layouts: the schedule beside the channel list, or a guide grid
@@ -28,6 +32,7 @@ This repository holds the releases of the Samsung app, ready to install with [Ap
 - Programme reminders, and search across channels and programmes
 - Catch-up where your provider has it: replay programmes, start one over, and rewind live TV; the past days earlier guide reads brought are kept; when a programme ends, keep watching or go back
 - Record to a USB stick in the TV (2019 sets and later), while AquaPlay is open, with a full-screen Recordings page where you carry on where you stopped
+- Save a catch-up programme to the USB stick
 - CH+ and CH- can page the channel list a page at a time, either way round
 - Stream quality for each channel, and a channel's guide chosen by hand
 - Your own channel numbers and remote buttons, and a number pad on the screen for remotes without digit keys
@@ -38,6 +43,7 @@ This repository holds the releases of the Samsung app, ready to install with [Ap
 - Sorted as your provider sends it, newest added, A to Z, year or rating, with a Default sort of your own, and quick even in a huge library
 - A page for each film, with its story, cast and director, and series in the same look with their cast and director and a row of episodes
 - Films and series from addons you add, with the address sent from your phone
+- New since last time and a New badge, a menu for each category (hide or lock it), the right film when the details are wrong, and descriptions translated with your own Google Gemini key
 - Trailers play inside AquaPlay
 - OK over a film or an episode shows the info bar first, with Pause ready; OK again pauses
 - Mark what you watch on your Simkl account
